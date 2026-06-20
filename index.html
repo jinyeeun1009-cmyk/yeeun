@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>치이카와 갤러리</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #fef7e6;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+h1 {
+  font-size: 2.5rem;
+  color: #5a4a3a;
+  margin-bottom: 12px;
+}
+p {
+  color: #8a7a6a;
+  margin-bottom: 40px;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  max-width: 1200px;
+}
+.card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  overflow: hidden;
+  width: 320px;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-6px);
+}
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+.card .label {
+  padding: 14px 18px;
+  font-size: 1rem;
+  color: #5a4a3a;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<h1>🐹 치이카와</h1>
+<p>나만의 치이카와 이미지 모음</p>
+<div class="gallery">
+  <div class="card">
+    <img src="치이카와1.png" alt="치이카와 1">
+    <div class="label">치이카와 #1</div>
+  </div>
+  <div class="card">
+    <img src="치이카와2.png" alt="치이카와 2">
+    <div class="label">치이카와 #2</div>
+  </div>
+  <div class="card">
+    <img src="치이카와3.png" alt="치이카와 3">
+    <div class="label">치이카와 #3</div>
+  </div>
+</div>
+</body>
+</html>
